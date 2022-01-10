@@ -1,8 +1,13 @@
 # Loading dependencies from a JSON file
+This is a way to store you dependencies in a simple data structure and loaded programmatically in your `SConstruct`
 
+You can save the following to a file, e.g., `deps.json`
 ```Python
-# You can save the following to a file, e.g., deps.json
-# [["a.do", ["i1", "i2"], ["o1", "o2"]], ["b.do", ["i3"], ["o4"]]]
+[["a.do", ["i1", "i2"], ["o1", "o2"]], ["b.do", ["i3"], ["o4"]]]
+```
+
+Then in your `SConstruct` you can do this:
+```Python
 def deps_from_json(fname):
     import json
     with open(fname, "r") as fhandle:
