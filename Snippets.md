@@ -1,3 +1,9 @@
+# PHONY target
+These are targets that don't correspond to built files. They are used just to run arbitrary commands (that don't fit well into the build-a-file mentality). The following executes `dir` when someone specifies the target `show_dir`. `"dir"` could be replaced with a real python function
+```
+env.AlwaysBuild(env.Alias("show_dir", action="dir"))
+```
+
 # Loading dependencies from a JSON file
 This is a way to store you dependencies in a simple data structure and loaded programmatically in your `SConstruct`
 
