@@ -1,6 +1,20 @@
+# R Builder
+A simple builder (doesn't clean-up the log file, and if run in parallel it should output to different log files)
+```Python
+env.Append(BUILDERS={'RBuilder': Builder(action='Rscript --vanilla $SOURCE > out.log')})
+```
+Usage example: `code_bld_obj = env.RBuilder(target="output_file", source="code.R")`
+
+# Python Builder
+A simple builder (doesn't clean-up the log file, and if run in parallel it should output to different log files)
+```Python
+env.Append(BUILDERS={'PyBuilder': Builder(action='python $SOURCE > out.log')})
+```
+Usage example: `code_bld_obj = env.PyBuilder(target="output_file", source="code.py")`
+
 # PHONY target
 These are targets that don't correspond to built files. They are used just to run arbitrary commands (that don't fit well into the build-a-file mentality). The following executes `dir` when someone specifies the target `show_dir`. `"dir"` could be replaced with a real python function
-```
+```Python
 env.AlwaysBuild(env.Alias("show_dir", action="dir"))
 ```
 
