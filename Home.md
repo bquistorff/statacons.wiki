@@ -10,7 +10,7 @@ Content:
 
 - [Troubleshooting](Troubleshooting):
     - [Diagnosing errors](Diagnosing-errors)
-    - Common errors
+    - Common errors(Common-errors)
 
 
 
