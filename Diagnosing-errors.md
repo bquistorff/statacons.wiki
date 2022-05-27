@@ -1,3 +1,5 @@
+1. If a `statacons` error is the result of a Stata do-file exiting with error, a `.log` file will be saved, typically to the directory from which you are running statacons. Examine this `.log` file to see if the error seems to be with the Stata code rather than with `SCons` or `statacons` per se.
+
 1. Exit and re-start all instances of Stata, Python, Anaconda, etc.
 
 2. Verify that all programs (ado-files and other) are up-to-date, that you are in fact using the ado-files that you think you are, and that Stata can find Python, SCons and pystatacons. In Stata:
