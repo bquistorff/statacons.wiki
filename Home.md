@@ -3,7 +3,7 @@ Welcome to the statacons wiki!
 Content:
 
 - Collaboration using GitHub and the SCons cache
-    * [Snippets](Collaboration-with-Statacons-Part-1:-Shared-code-on-GitHub)
+    * [Snippets](Collaboration-with-Statacons-Part-1-Shared-code-on-GitHub)
     * [Snippets](Snippets)
 
 - Additional functionality:
