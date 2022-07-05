@@ -14,5 +14,6 @@ Content:
     - [Diagnosing errors](Diagnosing-errors)
     - [Common errors](Common-errors)
 
+- [Applied Examples](Applied-Examples)
 
 
