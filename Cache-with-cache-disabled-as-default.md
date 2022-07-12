@@ -14,7 +14,7 @@ AddOption('--mycache-enable',
 )
 CacheDir('cache_directory' if GetOption('mycache_enable') else None)
 ```
-where `'cache_directory'` is the path to your cache.
+where `'cache_directory'` is the path to your cache, enclosed in single quotes.
 
 Alternatively, if you have defined `cache_dir` in `config_user.ini`, the last line will be
 ```
