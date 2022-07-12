@@ -14,8 +14,9 @@ AddOption('--mycache-enable',
 )
 CacheDir('cache_directory' if GetOption('mycache_enable') else None)
 ```
+where `'cache_directory'` is the path to your cache.
 
-or, if you have defined `cache_dir` in `config_user.ini`, the last line will be
+Alternatively, if you have defined `cache_dir` in `config_user.ini`, the last line will be
 ```
 CacheDir(env['CONFIG']['Project']['cache_dir'] if GetOption('mycache_enable') else None)
 ```
