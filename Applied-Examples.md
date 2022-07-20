@@ -1,6 +1,6 @@
 These are not intended to be complete sets of replication files. Rather, they contain the materials related to `statacons`. These consist primarily of  SConstructs and SConscripts, as well as auxilliary files, including Stata profiles (`profile.do`), configuration files (`config_local.ini`, `config_project.ini`), etc.
 
-* [Shumway and Wilson, JPubE, 2022](https://economics.byu.edu/00000176-0148-d489-a77f-a97ce0e30001/ssdi-judgeresponse-shumway-wilson-nov2020-pdf): [zip-file](https://github.com/bquistorff/statacons/raw/main/examples/appliedExample.zip). Features used:
+* [Shumway and Wilson, JPubE, 2022](https://economics.byu.edu/00000176-0148-d489-a77f-a97ce0e30001/ssdi-judgeresponse-shumway-wilson-nov2020-pdf): [appliedExample.zip](https://github.com/bquistorff/statacons/raw/main/examples/appliedExample.zip). Features used:
   * Downloads and unzips zip-file from Dropbox
   * Conduct dataprep (build) and analysis separately, transfers cleaned datasets from build to analysis
   * [Collaboration using GitHub and the SCons cache](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)
@@ -12,3 +12,7 @@ These are not intended to be complete sets of replication files. Rather, they co
   * Hierarchical build, i.e., "master" SConstruct with several SConscripts 
   * Post outputs to Overleaf
 
+* `introExample.texdoc` creates `Sec-IntroByExample.tex` file for the main paper (Section 2, "Introduction by example"). See [Example 2: texdoc](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming#example-2-texdoc) on the [Statacons and literate programming](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming) wiki page. Features used:
+  * Integration of statacons with literate programming, specifically texdoc ([Jann, Stata Journal, 2016](http://journals.sagepub.com/doi/10.1177/1536867X1601600201))
+  * Post outputs to Overleaf
+  * Compile PDF
