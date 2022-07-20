@@ -12,7 +12,10 @@ These are not intended to be complete sets of replication files. Rather, they co
   * Hierarchical build, i.e., "master" SConstruct with several SConscripts 
   * Post outputs to Overleaf
 
-* `introExample.texdoc` creates `Sec-IntroByExample.tex` file for the main paper (Section 2, "Introduction by example"). See [Example 2: texdoc](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming#example-2-texdoc) on the [Statacons and literate programming](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming) wiki page. Features used:
+* We produced our [web tutorial](https://bquistorff.github.io/statacons/swc.html) using `statacons` together with Stata's `dyntext` command.  See [Example 1: dyndoc](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming#example-1-dyndoc) on the [Statacons and literate programming](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming) wiki page. Features used:
+  * Integration of statacons with literate programming, specifically dyndoc and dyntext 
+
+* `introExample.texdoc` creates `Sec-IntroByExample.tex` for the main paper (Section 2, "Introduction by example"). See [Example 2: texdoc](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming#example-2-texdoc) on the [Statacons and literate programming](https://github.com/bquistorff/statacons/wiki/Statacons-and-literate-programming) wiki page. Features used:
   * Integration of statacons with literate programming, specifically texdoc ([Jann, Stata Journal, 2016](http://journals.sagepub.com/doi/10.1177/1536867X1601600201))
   * Post outputs to Overleaf
   * Compile PDF
