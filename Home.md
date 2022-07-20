@@ -16,4 +16,6 @@ Content:
 
 - [Applied Examples](Applied-Examples)
 
+- [Potential future improvements](Potential-future-improvements) (user contributions welcome)
+
 
