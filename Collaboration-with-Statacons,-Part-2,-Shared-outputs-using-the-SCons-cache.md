@@ -15,7 +15,7 @@ Here is an example of designating a cache directory directly in a SConstruct fil
 
 ![part2 0 1](https://user-images.githubusercontent.com/92002881/183453711-dd702bdf-6f7c-4407-bc60-06af9fd1d286.png)
 
-You can also set this up in the config_local file. This is preferable, especially for projects with multiple collaborators with different paths to the location of the shared cache folder (e.g., Dropbox) because you can update the SConstruct without needing to replace the hard coded directory file each time the SConstruct changes. 
+You can also set this up in the `config_local file`. This is preferable, especially for projects with multiple collaborators with different paths to the location of the shared cache folder (e.g., Dropbox) because you can update the SConstruct without needing to replace the hard coded directory file each time the SConstruct changes. 
 
 
 ![part2 0 2](https://user-images.githubusercontent.com/92002881/183453712-8acf7c50-d322-48cf-ab6f-83d4cfe6f4f3.png)
@@ -34,12 +34,12 @@ Initially, `scons_cache` directory is empty.
 
 ## 2.1 User A makes edits to dataprep.do
 
-This will be the same edit as above. Similarly, User B starts with statacons having most recently run the unedited version of dataprep.do. 
+This will be the same edit as above. Similarly, User B starts with statacons having most recently run the unedited version of ‘dataprep.do’. 
 
 
 ## 2.2 User A runs statacons, debug(explain) but uses the cache
 
-Next, User A runs the updated dataprep file.
+Next, User A runs the updated ‘dataprep.do’ file.
 
 
 ![part2 2 1](https://user-images.githubusercontent.com/92002881/183453716-76b7224d-7276-410f-a175-743896793cf0.png)
@@ -64,7 +64,7 @@ User A posts the code to GitHub. This process is the same as before.
 
 ## 2.4 User B pulls edited dataprep.do from GitHub, runs statacons
 
-User B pulls the edited dataprep.do file over GitHub. 
+User B pulls the edited ‘dataprep.do’ file over GitHub. 
 
 
 ![part2 4 1](https://user-images.githubusercontent.com/92002881/183453694-d79d32bd-f18a-46ef-a5d7-79015b009fb3.png)
@@ -78,13 +78,13 @@ User B  runs `statacons`, and is able to retrieve the output files.
 ![part2 4 2](https://user-images.githubusercontent.com/92002881/183454247-d1b25a43-e5b7-4f9f-906d-f926b09ecd20.png)
 
 
-Notice that none of the do-files need to run, statacons simply pulls the outputs from the cache.
+Notice that none of the `.do` files need to run, statacons simply pulls the outputs from the cache.
 
 ![part2 4 3](https://user-images.githubusercontent.com/92002881/183454245-76ac3657-e370-4305-ba3f-5cfc9e16749a.png)
 
 ## 2.5 User B makes edits to analysis.do and runs statacons
 
-Now, User B edits ‘analysis.do’ and  reruns statacons. Notice only analysis is running now. The outputs are defined as misses because they haven’t been built using the updated code.
+Now, User B edits ‘analysis.do’ and  reruns statacons. Notice only ‘analysis.do’ is running now. The outputs are defined as misses because they haven’t been built using the updated code.
 
 
 ![part2 5 1](https://user-images.githubusercontent.com/92002881/183453701-bd4a3bba-67ed-4729-9291-63c61fa8950e.png)
@@ -119,13 +119,13 @@ User B shares the new code file with User A on the GitHub repository.
 
 ## 2.8 User A runs statacons
 
-User A pulls the new `analysis.do’ and runs ‘statacons’ again. User A’s statacons recognizes the cache outputs (scatterlot.pdf and resgressionTable.tex”) of ‘analysis.do’ and does not rebuild the outputs. 
+User A pulls the new ‘analysis.do’ and runs `statacons` again. User A’s statacons recognizes the cache outputs (scatterlot.pdf and resgressionTable.tex”) of ‘analysis.do’ and does not rebuild the outputs. 
 
 
 ![part2 8 1](https://user-images.githubusercontent.com/92002881/183453708-5b7ab82f-0c95-4a8f-8360-0ca1cec3adce.png)
 
 
-User A’s outputs have updated locally, even though analysis.do didn’t run.
+User A’s outputs have updated locally, even though ‘analysis.do’ didn’t run.
 
 
 ![part2 8 2](https://user-images.githubusercontent.com/92002881/183453710-a7a071fe-c58e-42ef-b7c9-53deb329d683.png)
