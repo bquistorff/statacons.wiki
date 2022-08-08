@@ -141,26 +141,26 @@ Users should take care not to update the cache unnecessarily, and only update th
 
 **SCons cache** options from Appendix B
 
-**cache_debug(-) ** prints information on the cache files being used to the screen
+**cache_debug(-)** prints information on the cache files being used to the screen
 
    SCons equivalent: --cache-debug=-
 
-**cache_debug(_file_) ** saves information on the cache files being used to _file_
+**cache_debug(_file_)** saves information on the cache files being used to _file_
 
    SCons equivalent: --cache-debug=_file_
 
-**cache_disable ** tells statacons to not write files to the cache, nor use files from the cache
+**cache_disable** tells statacons to not write files to the cache, nor use files from the cache
 
    SCons equivalent: --cache-disable, --no-cache
 
-**cache_force ** writes all derived files to the cache, whether they are built in this call to SCons or have previously been built. This overrides the default, which is to write only files that are built or rebuilt in the current call to SCons
+**cache_force** writes all derived files to the cache, whether they are built in this call to SCons or have previously been built. This overrides the default, which is to write only files that are built or rebuilt in the current call to SCons
 
    SCons equivalent: --cache-force, --cache-populate
 
-**cache_readonly ** will use files from the cache but will not write files to the cache
+**cache_readonly** will use files from the cache but will not write files to the cache
 
    SCons equivalent: --cache-readonly
 
-**cache_show ** by default, SCons will print “**retrieved _file _from cache**”** **to the screen when it pulls a file from the cache rather than building it. With **cache_show **enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
+**cache_show** by default, SCons will print “**retrieved _file _from cache**”** **to the screen when it pulls a file from the cache rather than building it. With **cache_show **enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
 
    SCons equivalent: --cache-show
