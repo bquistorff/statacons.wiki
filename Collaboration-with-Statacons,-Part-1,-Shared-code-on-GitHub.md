@@ -35,7 +35,7 @@ Throughout the tutorial, User A uses a lighter interface while User B has Stata 
 ## 1.1  User A makes edits to dataprep.do
 
 User A edits ‘dataprep.do’, creating a cubed variable, then reruns statacons and sees the changes.
-
+![part1 1 1](https://user-images.githubusercontent.com/92002881/183445307-5e4ff3b3-b89b-40fe-ab5d-6c0fd8f3d19e.png)
 
 ## 1.2 User A runs statacons, debug(explain) 
 
