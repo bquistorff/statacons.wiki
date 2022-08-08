@@ -76,7 +76,9 @@ These changes automatically update where the GitHub repository is stored locally
 We’re assuming that User B had been up to date before the change to dataprep.do. The tree shows that ‘auto-modified.dta' is no longer current.
 
 
- Now, User B runs statacons with the updated dataprep.do file**. **Note that stata reruns dataprep.do to recreate ‘auto-modified.dta’, then runs analysis.do because ‘auto-modified.dta’ has now changed. 
+Now, User B runs statacons with the updated dataprep.do file**. 
+
+**Note that stata reruns dataprep.do to recreate ‘auto-modified.dta’, then runs analysis.do because ‘auto-modified.dta’ has now changed. 
 
 
 
