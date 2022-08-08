@@ -26,7 +26,7 @@ In the Sconstruct, you add these lines. (The last line in the important one, the
 ![part2 0 3](https://user-images.githubusercontent.com/92002881/183453713-4804fe42-cdb4-4201-9fc8-7d2a6660dde9.png)
 
 
-Initially, scons_cache directory is empty.
+Initially, `scons_cache` directory is empty.
 
 
 ![part2 0 4](https://user-images.githubusercontent.com/92002881/183453714-286c689c-84ca-4359-8f5e-57575887bd1f.png)
@@ -70,7 +70,7 @@ User B pulls the edited dataprep.do file over GitHub.
 ![part2 4 1](https://user-images.githubusercontent.com/92002881/183453694-d79d32bd-f18a-46ef-a5d7-79015b009fb3.png)
 
 
-User B  runs statacons, and is able to retrieve the output files.  
+User B  runs `statacons`, and is able to retrieve the output files.  
 
 `cache_debug(-)` shows which outputs statacons wants to pull from the cache and which are successfully pulled. In this case, all three are a success.
 
@@ -134,7 +134,7 @@ User A’s outputs have updated locally, even though analysis.do didn’t run.
 
 ## Caveats and Best Practices when using the SCons cache
 
-Users should take care not to update the cache unnecessarily, and only update the cache when work is complete. Repeatedly pushing work in progress to the cache will cause the cache to get bloated. See the discussion in Appendix B on the cache_readonly, cache_disable and cache_force options, and the Wiki page on disabling the cache by default ([https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)). 
+Users should take care not to update the cache unnecessarily, and only update the cache when work is complete. Repeatedly pushing work in progress to the cache will cause the cache to get bloated. See the discussion in Appendix B on the `cache_readonly`, `cache_disable` and `cache_force options`, and the Wiki page on disabling the cache by default ([https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)). 
 
 
 ---
@@ -143,24 +143,24 @@ Users should take care not to update the cache unnecessarily, and only update th
 
 **cache_debug(-)** prints information on the cache files being used to the screen
 
-   SCons equivalent: --cache-debug=-
+   SCons equivalent: `--cache-debug=-`
 
 **cache_debug(_file_)** saves information on the cache files being used to _file_
 
-   SCons equivalent: --cache-debug=_file_
+   SCons equivalent: `--cache-debug=_file_`
 
 **cache_disable** tells statacons to not write files to the cache, nor use files from the cache
 
-   SCons equivalent: --cache-disable, --no-cache
+   SCons equivalent: `--cache-disable`, `--no-cache`
 
 **cache_force** writes all derived files to the cache, whether they are built in this call to SCons or have previously been built. This overrides the default, which is to write only files that are built or rebuilt in the current call to SCons
 
-   SCons equivalent: --cache-force, --cache-populate
+   SCons equivalent: `--cache-force`, `--cache-populate`
 
 **cache_readonly** will use files from the cache but will not write files to the cache
 
-   SCons equivalent: --cache-readonly
+   SCons equivalent: `--cache-readonly`
 
 **cache_show** by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With **cache_show ** enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
 
-   SCons equivalent: --cache-show
+   SCons equivalent: `--cache-show`
