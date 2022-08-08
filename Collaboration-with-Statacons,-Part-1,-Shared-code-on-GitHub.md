@@ -34,12 +34,12 @@ Throughout the tutorial, User A uses a lighter interface while User B has Stata 
 
 ## 1.1  User A makes edits to dataprep.do
 
-User A edits `dataprep.do’, creating a cubed variable, then reruns statacons and sees the changes.
+User A edits ‘dataprep.do’, creating a cubed variable, then reruns statacons and sees the changes.
 
 
 ## 1.2 User A runs statacons, debug(explain) 
 
-User A’s Statacons rebuilds `auto-modified.dta’ and parts of the signature of `auto-modified.dta’ were changed due to editing, so statacons re-runs analysis.do to re-build the final outputs.
+User A’s Statacons rebuilds ‘auto-modified.dta’ and parts of the signature of ‘auto-modified.dta’ were changed due to editing, so statacons re-runs analysis.do to re-build the final outputs.
 
 
 
@@ -73,7 +73,7 @@ These changes automatically update where the GitHub repository is stored locally
 
 ## 1.5 User B runs the latest code using statacons
 
-We’re assuming that User B had been up to date before the change to dataprep.do. The tree shows that ‘auto-modified.dta’ is no longer current.
+We’re assuming that User B had been up to date before the change to dataprep.do. The tree shows that ‘auto-modified.dta' is no longer current.
 
 
  Now, User B runs statacons with the updated dataprep.do file**. **Note that stata reruns dataprep.do to recreate ‘auto-modified.dta’, then runs analysis.do because ‘auto-modified.dta’ has now changed. 
