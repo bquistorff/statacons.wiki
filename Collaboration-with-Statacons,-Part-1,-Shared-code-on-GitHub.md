@@ -46,7 +46,7 @@ User A’s `statacons` rebuilds ‘auto-modified.dta’ and parts of the signatu
 
 ## 1.3 User A pushes edits to GitHub
 
-The GitHub desktop should now look like this for User A. The yellow box next to ‘dataprep.do’ under the changes tab indicates that ‘dataprep.do’ was changed, while the green highlighting shows which lines were added to the do-file. Removed lines would be highlighted in red. 
+The GitHub desktop should now look like this for User A. The yellow box next to ‘dataprep.do’ under the changes tab indicates that ‘dataprep.do’ was changed, while the green highlighting shows which lines were added to the `.do` file. Removed lines would be highlighted in red. 
 
 ![part1 3 1](https://user-images.githubusercontent.com/92002881/183446664-5221963b-bc51-4aca-aeed-a9d3d6dd66c1.png)
 
