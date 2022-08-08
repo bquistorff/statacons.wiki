@@ -65,7 +65,7 @@ When User B pulls up the GitHub desktop, they will see an option to fetch the or
 
 
 
-After fetching the origin, **User B** will see the option to pull the changes that were uploaded by User A. 
+After fetching the origin, User B will see the option to pull the changes that were uploaded by User A. 
 
 
 These changes automatically update where the GitHub repository is stored locally.
