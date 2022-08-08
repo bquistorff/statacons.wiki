@@ -53,6 +53,7 @@ The GitHub desktop should now look like this for User A. The yellow box next to 
 ![part1 3 1](https://user-images.githubusercontent.com/92002881/183446664-5221963b-bc51-4aca-aeed-a9d3d6dd66c1.png)
 
 In the bottom left corner, a user can name the commit, and commit the changes. We recommend using a descriptive name rather than simply “update _filename_” like GitHub suggests, in order to more accurately be able to go back and understand the purpose of the changes.
+
 ![part1 3 2](https://user-images.githubusercontent.com/92002881/183446665-4a882f21-a63b-4253-b903-9fccb11b4b65.png)
 
  
@@ -71,6 +72,7 @@ When User B pulls up the GitHub desktop, they will see an option to fetch the or
 
 
 After fetching the origin, User B will see the option to pull the changes that were uploaded by User A. 
+
 ![part1 4 2](https://user-images.githubusercontent.com/92002881/183446670-ca85b866-48d5-4d14-abca-a6da0868352b.png)
 
 
