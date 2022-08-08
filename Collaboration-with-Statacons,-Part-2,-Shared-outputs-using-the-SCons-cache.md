@@ -34,7 +34,7 @@ Initially, `scons_cache` directory is empty.
 
 ## 2.1 User A makes edits to dataprep.do
 
-This will be the same edit as above. Similarly, User B starts with statacons having most recently run the unedited version of ‘dataprep.do’. 
+This will be the same edit as above. Similarly, User B starts with `statacons` having most recently run the unedited version of ‘dataprep.do’. 
 
 
 ## 2.2 User A runs statacons, debug(explain) but uses the cache
@@ -72,19 +72,19 @@ User B pulls the edited ‘dataprep.do’ file over GitHub.
 
 User B  runs `statacons`, and is able to retrieve the output files.  
 
-`cache_debug(-)` shows which outputs statacons wants to pull from the cache and which are successfully pulled. In this case, all three are a success.
+`cache_debug(-)` shows which outputs `statacons` wants to pull from the cache and which are successfully pulled. In this case, all three are a success.
 
 
 ![part2 4 2](https://user-images.githubusercontent.com/92002881/183454247-d1b25a43-e5b7-4f9f-906d-f926b09ecd20.png)
 
 
-Notice that none of the `.do` files need to run, statacons simply pulls the outputs from the cache.
+Notice that none of the `.do` files need to run, `statacons` simply pulls the outputs from the cache.
 
 ![part2 4 3](https://user-images.githubusercontent.com/92002881/183454245-76ac3657-e370-4305-ba3f-5cfc9e16749a.png)
 
 ## 2.5 User B makes edits to analysis.do and runs statacons
 
-Now, User B edits ‘analysis.do’ and  reruns statacons. Notice only ‘analysis.do’ is running now. The outputs are defined as misses because they haven’t been built using the updated code.
+Now, User B edits ‘analysis.do’ and  reruns `statacons`. Notice only ‘analysis.do’ is running now. The outputs are defined as misses because they haven’t been built using the updated code.
 
 
 ![part2 5 1](https://user-images.githubusercontent.com/92002881/183453701-bd4a3bba-67ed-4729-9291-63c61fa8950e.png)
@@ -119,7 +119,7 @@ User B shares the new code file with User A on the GitHub repository.
 
 ## 2.8 User A runs statacons
 
-User A pulls the new ‘analysis.do’ and runs `statacons` again. User A’s statacons recognizes the cache outputs (scatterlot.pdf and resgressionTable.tex”) of ‘analysis.do’ and does not rebuild the outputs. 
+User A pulls the new ‘analysis.do’ and runs `statacons` again. User A’s `statacons` recognizes the cache outputs (scatterlot.pdf and resgressionTable.tex”) of ‘analysis.do’ and does not rebuild the outputs. 
 
 
 ![part2 8 1](https://user-images.githubusercontent.com/92002881/183453708-5b7ab82f-0c95-4a8f-8360-0ca1cec3adce.png)
@@ -149,7 +149,7 @@ Users should take care not to update the cache unnecessarily, and only update th
 
    SCons equivalent: `--cache-debug=_file_`
 
-**cache_disable** tells statacons to not write files to the cache, nor use files from the cache
+**cache_disable** tells `statacons` to not write files to the cache, nor use files from the cache
 
    SCons equivalent: `--cache-disable`, `--no-cache`
 
@@ -161,6 +161,6 @@ Users should take care not to update the cache unnecessarily, and only update th
 
    SCons equivalent: `--cache-readonly`
 
-**cache_show** by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With **cache_show ** enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
+**cache_show** by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With **cache_show** enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
 
    SCons equivalent: `--cache-show`
