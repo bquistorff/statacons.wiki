@@ -106,7 +106,7 @@ User B
 ![part2 5 4](https://user-images.githubusercontent.com/92002881/183453705-661ea7b6-f3ed-4dc3-b2cd-b9eb5a987e20.png)
 
 
-Notice there are now 5 files in the cache. The old versions of scatterplot.pdf and regressionTable.tex are still present. 
+Notice there are now 5 files in the cache. The old versions of ‘scatterplot.pdf’ and ‘regressionTable.tex’ are still present. 
 
 
 ## 2.6 User B pushes code to GitHub
@@ -119,7 +119,7 @@ User B shares the new code file with User A on the GitHub repository.
 
 ## 2.8 User A runs statacons
 
-User A pulls the new ‘analysis.do’ and runs `statacons` again. User A’s `statacons` recognizes the cache outputs (scatterlot.pdf and resgressionTable.tex”) of ‘analysis.do’ and does not rebuild the outputs. 
+User A pulls the new ‘analysis.do’ and runs `statacons` again. User A’s `statacons` recognizes the cache outputs (‘scatterlot.pdf’ and ‘resgressionTable.tex’) of ‘analysis.do’ and does not rebuild the outputs. 
 
 
 ![part2 8 1](https://user-images.githubusercontent.com/92002881/183453708-5b7ab82f-0c95-4a8f-8360-0ca1cec3adce.png)
@@ -141,26 +141,26 @@ Users should take care not to update the cache unnecessarily, and only update th
 
 **SCons cache** options from Appendix B
 
-**cache_debug(-)** prints information on the cache files being used to the screen
+`cache_debug(-)` prints information on the cache files being used to the screen
 
    SCons equivalent: `--cache-debug=-`
 
-**cache_debug(_file_)** saves information on the cache files being used to _file_
+`cache_debug(_file_)` saves information on the cache files being used to _file_
 
    SCons equivalent: `--cache-debug=_file_`
 
-**cache_disable** tells `statacons` to not write files to the cache, nor use files from the cache
+`cache_disable` tells `statacons` to not write files to the cache, nor use files from the cache
 
    SCons equivalent: `--cache-disable`, `--no-cache`
 
-**cache_force** writes all derived files to the cache, whether they are built in this call to SCons or have previously been built. This overrides the default, which is to write only files that are built or rebuilt in the current call to SCons
+`cache_force` writes all derived files to the cache, whether they are built in this call to SCons or have previously been built. This overrides the default, which is to write only files that are built or rebuilt in the current call to SCons
 
    SCons equivalent: `--cache-force`, `--cache-populate`
 
-**cache_readonly** will use files from the cache but will not write files to the cache
+`cache_readonly` will use files from the cache but will not write files to the cache
 
    SCons equivalent: `--cache-readonly`
 
-**cache_show** by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With **cache_show** enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
+`cache_show` by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With `cache_show` enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
 
    SCons equivalent: `--cache-show`
