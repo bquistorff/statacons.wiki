@@ -161,6 +161,6 @@ Users should take care not to update the cache unnecessarily, and only update th
 
    SCons equivalent: --cache-readonly
 
-**cache_show** by default, SCons will print “**retrieved _file _from cache**”** **to the screen when it pulls a file from the cache rather than building it. With **cache_show **enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
+**cache_show** by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With **cache_show ** enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
 
    SCons equivalent: --cache-show
