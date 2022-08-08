@@ -11,7 +11,7 @@ In the SConstruct, we can designate a shared folder to store the cache:
 
 Here is an example of designating a cache directory directly in a SConstruct file. This is also called hard-coding. 
 
-`CacheDir(“_shared folder path_”)`
+`CacheDir(“ _shared folder path_ ”)`
 
 ![part2 0 1](https://user-images.githubusercontent.com/92002881/183453711-dd702bdf-6f7c-4407-bc60-06af9fd1d286.png)
 
