@@ -16,8 +16,6 @@ _Suppose that Users A and B are collaborating on the Introductory Example of Sec
 
 We give a demonstration of real time collaboration, following these steps:
 
-
-
 1. User A makes edits to dataprep.do and runs statacons
 2. User A pushes the code to GitHub
 3. User B gets the edited code from GitHub
@@ -48,7 +46,7 @@ User A’s Statacons rebuilds ‘auto-modified.dta’ and parts of the signature
 
 ## 1.3 User A pushes edits to GitHub
 
-The GitHub desktop should now look like this for User A. The yellow box next to dataprep.do under the changes tab indicates that dataprep.do was changed, while the green highlighting shows which lines were added to the do-file. Removed lines would be highlighted in red. 
+The GitHub desktop should now look like this for User A. The yellow box next to ‘dataprep.do’ under the changes tab indicates that ‘dataprep.do’ was changed, while the green highlighting shows which lines were added to the do-file. Removed lines would be highlighted in red. 
 
 ![part1 3 1](https://user-images.githubusercontent.com/92002881/183446664-5221963b-bc51-4aca-aeed-a9d3d6dd66c1.png)
 
@@ -70,7 +68,6 @@ When User B pulls up the GitHub desktop, they will see an option to fetch the or
 ![part1 4 1](https://user-images.githubusercontent.com/92002881/183446669-f02b2026-7a85-4e49-a8b6-f1530562028e.png)
 
 
-
 After fetching the origin, User B will see the option to pull the changes that were uploaded by User A. 
 
 ![part1 4 2](https://user-images.githubusercontent.com/92002881/183446670-ca85b866-48d5-4d14-abca-a6da0868352b.png)
@@ -81,7 +78,7 @@ These changes automatically update where the GitHub repository is stored locally
 
 ## 1.5 User B runs the latest code using statacons
 
-We’re assuming that User B had been up to date before the change to dataprep.do. The tree shows that ‘auto-modified.dta' is no longer current.
+We’re assuming that User B had been up to date before the change to ‘dataprep.do’. The tree shows that ‘auto-modified.dta’ is no longer current.
 
 ![part1 5 1](https://user-images.githubusercontent.com/92002881/183446673-15496804-74a4-4619-979b-ad70116db44d.png)
 
@@ -99,7 +96,9 @@ Now, User B runs statacons with the updated dataprep.do file**. \
 
 ## 1.6 User B makes edits to analysis.do, runs statacons, and pushes edits to GitHub
 
-Now, User B edits ‘analysis.do’ User B’s original analysis.do is here.
+Now, User B edits ‘analysis.do’. 
+
+User B’s original ‘analysis.do’ is here.
 
 ![part1 6 1](https://user-images.githubusercontent.com/92002881/183446677-352c08d0-a1c4-40be-8896-fe639a179363.png)
 
@@ -118,12 +117,12 @@ User B pushes the edited analysis.do on github.
 
 ## 1.7 User A gets edited ‘analysis.do’ code from GitHub and runs statacons
 
-User A pulls the updated analysis.do from GitHub and reruns statacons. analysis.do has changed, so we expect that statacons will run it again. When using the tree(status,prune) option, notice that scatterplot.pdf and regressionTable.tex are not current. 
+User A pulls the updated ‘analysis.do’ from GitHub and reruns `statacons`. ‘analysis.do’ has changed, so we expect that `statacons` will run it again. When using the `tree(status,prune)` option, notice that ‘scatterplot.pdf’ and ‘regressionTable.tex’ are not current. 
 
 ![part1 7 1](https://user-images.githubusercontent.com/92002881/183446682-b95ca074-072f-48dc-a876-dddd6770a388.png)
 ![part1 7 2](https://user-images.githubusercontent.com/92002881/183446659-f33ae7a4-55b1-43a4-b271-7b4a9bc274d8.png)
 
-As expected, statacons re-built scatterplot.pdf because its source file analysis.do changed.
+As expected, `statacons` re-built  ‘scatterplot.pdf’ because its source file ‘analysis.do’ changed.
 
 This task had a relatively simple dependency tree, and was not costly as far as time. However, on a more involved project, you do not want to be rerunning everything after each minor edit to a do-file. Using the cache will eliminate this issue. 
 
