@@ -1,4 +1,4 @@
-Welcome to the statacons wiki!
+Welcome to the statacons wiki! User contributions are welcome.
 
 Content:
 
@@ -16,6 +16,6 @@ Content:
 
 - [Applied Examples](Applied-Examples)
 
-- [Potential future improvements](Potential-future-improvements) (user contributions welcome)
+- [Potential future improvements](Potential-future-improvements) 
 
 
