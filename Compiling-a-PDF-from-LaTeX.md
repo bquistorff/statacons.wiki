@@ -12,7 +12,7 @@ See especially `SConstructCompilePDF`, `code/results.tex` and `code/results.bibt
 
 Output here: [results.pdf](https://bquistorff.github.io/statacons/_downloads/b5b5ee4e28c14eb2e16082f59c2cec6d/results.pdf)
 
-# Example 2: Bakhtiar, Guiteras, Levinsohn and Mobarak, 2022:
+# Example 2: Bakhtiar, Guiteras, Levinsohn and Mobarak, 2022
 
 See SConscripts in [BGD-San-Soc-statacons.7z](https://github.com/bquistorff/statacons/raw/main/examples/BGD-San-Soc-statacons.7z)
 
