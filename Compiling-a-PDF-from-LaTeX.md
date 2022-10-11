@@ -35,3 +35,4 @@ pdf_output_AllVill = env.PDF(
 
 ~~~~
 
+.tex file and .pdf outputs here: [https://github.com/bquistorff/statacons/raw/main/examples/BGLM-San-Soc-example-PDF.zip](https://github.com/bquistorff/statacons/raw/main/examples/BGLM-San-Soc-example-PDF.zip)
