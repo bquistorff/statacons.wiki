@@ -9,6 +9,7 @@ Content:
          * [Part 2: Shared outputs using the SCons cache](Collaboration-with-Statacons,-Part-2,-Shared-outputs-using-the-SCons-cache)
     - [Statacons and literate programming](Statacons-and-literate-programming)
     - [Cache with cache disabled by default](Cache-with-cache-disabled-as-default)
+    - [Compiling a PDF from LaTeX](Compiling-a-PDF-from-LaTeX)
 
 - [Troubleshooting](Troubleshooting):
     - [Diagnosing errors](Diagnosing-errors)
