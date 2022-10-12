@@ -4,7 +4,7 @@ Content:
 
 - Additional functionality:
     * [Snippets](Snippets)
-    - Collaboration using GitHub and the SCons cache 
+    - [Collaboration using GitHub and the SCons cache](Collaboration-using-GitHub-and-the-SCons-cache) 
          * [Part 1: Shared Code on GitHub](Collaboration-with-Statacons,-Part-1,-Shared-code-on-GitHub)
          * [Part 2: Shared outputs using the SCons cache](Collaboration-with-Statacons,-Part-2,-Shared-outputs-using-the-SCons-cache)
     - [Statacons and literate programming](Statacons-and-literate-programming)
