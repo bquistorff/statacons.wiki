@@ -4,12 +4,12 @@ These are not intended to be complete sets of replication files. Rather, they co
   * Downloads and unzips zip-file from Dropbox
   * Conduct dataprep (build) and analysis separately, transfers cleaned datasets from build to analysis
   * [Collaboration using GitHub and the SCons cache](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)
-  * Parallel builds (currently not available in Statacons, requires SCons in terminal)
+  * [Parallel builds](https://bquistorff.github.io/statacons/appendix-A-OtherAdvanced.html#a-2-parallel-builds) (currently not available in Statacons, requires SCons in terminal)
 
 * [Bakhtiar, Guiteras, Levinsohn and Mobarak, "Social and Financial Incentives for Overcoming a Collective Action Problem," 2022](https://go.ncsu.edu/rpguiter.bgd-san-soc): [BGD-San-Soc-statacons.7z](https://github.com/bquistorff/statacons/raw/main/examples/BGD-San-Soc-statacons.7z). Features used:
   * [Collaboration using GitHub and the SCons cache](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)
   * [Cache with cache disabled by default](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)
-  * Hierarchical build, i.e., "master" SConstruct with several SConscripts 
+  * [Hierarchical build](https://bquistorff.github.io/statacons/appendix-A-OtherAdvanced.html#a-1-sconscripts-and-hierarchical-builds), i.e., "master" SConstruct with several SConscripts 
   * Post outputs to Overleaf
   * [Compiling a PDF from LaTeX](https://github.com/bquistorff/statacons/wiki/Compiling-a-PDF-from-LaTeX)
 
