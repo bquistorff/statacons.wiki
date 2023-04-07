@@ -1,6 +1,6 @@
 These are not intended to be complete sets of replication files. Rather, they contain the materials related to `statacons`. These consist primarily of  SConstructs and SConscripts, as well as auxilliary files, including Stata profiles (`profile.do`), configuration files (`config_local.ini`, `config_project.ini`), etc.
 
-* [Shumway and Wilson, JPubE, 2022](https://economics.byu.edu/00000176-0148-d489-a77f-a97ce0e30001/ssdi-judgeresponse-shumway-wilson-nov2020-pdf): [appliedExample.zip](https://github.com/bquistorff/statacons/raw/main/examples/appliedExample.zip). Features used:
+* [Shumway and Wilson, JPubE, 2022](https://economics.byu.edu/00000176-0148-d489-a77f-a97ce0e30001/ssdi-judgeresponse-shumway-wilson-nov2020-pdf): [appliedExample.zip](https://github.com/bquistorff/statacons/raw/main/examples/appliedExample.zip). This is the Applied Example presented in Section 4 of the statacons Stata Journal paper. Features used:
   * Downloads and unzips zip-file from Dropbox
   * Conduct dataprep (build) and analysis separately, transfers cleaned datasets from build to analysis
   * [Collaboration using GitHub and the SCons cache](https://github.com/bquistorff/statacons/wiki/Cache-with-cache-disabled-as-default)
