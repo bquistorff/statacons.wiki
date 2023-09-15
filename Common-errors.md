@@ -1,6 +1,6 @@
 Contribute common errors with diagnosis and treatment here.
 
-# Error when computing dta-signature:
+# Error when computing dta-signature
 
 There was a bug in early versions of `complete_datasignature.ado` that caused errors when data labels or notes included double-quotes.
 
