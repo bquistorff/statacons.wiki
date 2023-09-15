@@ -1,6 +1,16 @@
 Contribute common errors with diagnosis and treatment here.
 
+# Error when computing dta-signature:
 
+There was a bug in early versions of `complete_datasignature.ado` that caused errors when data labels or notes included double-quotes.
+
+Update `complete_datasignature.ado`:
+
+~~~~
+net install statacons, from(https://raw.github.com/bquistorff/statacons/main/) force replace
+~~~~
+
+If you have `statacons` and `complete_datasignature` installed in multiple locations, you may need to update both the "local" and "default" locations. The explanation is a bit complex, but essentially the problem is that when Python opens Stata for the purpose of creating file signatures, it may not see a local `profile.do` directing it to the local version of `complete_datasignature`.
 
 # File conflicts (Error 608)
 
