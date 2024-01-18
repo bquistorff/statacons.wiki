@@ -12,7 +12,7 @@
     python which pystatacons
 ~~~~
 
-3. Because the mechanics of `statacons` are a complex (Stata calls Python, which loads SCons and pystatacons, then calls SCons, which then calls Stata in batch mode), it can be difficult to see exactly where an error is occurring. To attempt to isolate the problem:
+3. Because the mechanics of `statacons` are a bit complex (Stata calls Python, which loads SCons and pystatacons, then calls SCons, which then calls Stata in batch mode), it can be difficult to see exactly where an error is occurring. To attempt to isolate the problem:
     1. Check that your code runs in Stata (`do code/dofile.do` as usual from within Stata). 
     2. Check whether your code runs in Stata's batch mode from your terminal of choice (e.g., `"C:\Program Files\Stata16\StataSE.exe" /e do "code/dofile.do"`). 
     3. Look at the output of `statacons, show_config` to see whether `statacons` is finding Stata properly, etc. If you obtain surprising results from `statacons, show_config`, examine `config_local.ini` and `config_project.ini` to see if you are setting any variables incorrectly.
