@@ -46,3 +46,13 @@ Solution: instruct Stata to close the relevant files (e.g., `log close _all` or 
   log type:  smcl
  closed on:  27 May 2022, 12:18:50
 ~~~~
+
+# do-files take much longer than expected
+
+Check that you have installed the Python package `pywin32`. To install, open the relevant command prompt (e.g., Powershell, Anaconda Powershell Prompt):
+
+~~~~
+pip install pywin32
+~~~~
+
+You may have to run the terminal app in Administrator mode.
