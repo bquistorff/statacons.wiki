@@ -1,7 +1,7 @@
 # Wiki: Collaborative workflows
 
 
-# Goal
+# Goals
 
 **1. Show how to collaborate just with shared code on github**
 
@@ -9,10 +9,13 @@
 
 **3. Show how to add a shared scons cache on Dropbox to fix this issue**
 
-_Suppose that Users A and B are collaborating on the Introductory Example of Section 2. User A is working primarily on the dataprep task and User B is working primarily on analysis. We'll distinguish between User A and User B by using different schemes, User A will use gray-blue scheme and User B will use black-yellow scheme._
+In Part 1, we will address Goal 1, using statacons while sharing code on github.
 
+In Part 2, we will address Goals 2 and 3.
 
 # Part 1. Sharing Code on GitHub
+
+_Suppose that Users A and B are collaborating on the Introductory Example of Section 2. User A is working primarily on the dataprep task and User B is working primarily on analysis. We'll distinguish between User A and User B by using different schemes, User A will use gray-blue scheme and User B will use black-yellow scheme._
 
 We give a demonstration of real time collaboration, following these steps:
 
