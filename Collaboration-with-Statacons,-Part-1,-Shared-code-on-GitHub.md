@@ -4,13 +4,14 @@ _Suppose that Users A and B are collaborating on the Introductory Example of Sec
 
 We give a demonstration of real time collaboration, following these steps:
 
-1. User A makes edits to dataprep.do and runs statacons
-2. User A pushes the code to GitHub
-3. User B gets the edited code from GitHub
-4. User B runs the latest code using statacons
-5. User B makes edits to analysis.do and runs statacons to update the outputs
-6. User B pushes the code to GitHub
-7. User A gets the latest code from GitHub and runs statacons to create the updated outputs
+1. User A makes edits to dataprep.do 
+2. User A runs statacons
+3. User A pushes the code to GitHub
+4. User B gets the edited code from GitHub
+5. User B runs the latest code using statacons
+6. User B makes edits to analysis.do and runs statacons to update the outputs
+7. User B pushes the code to GitHub
+8. User A gets the latest code from GitHub and runs statacons to create the updated outputs
 
 Our demonstration will show how this collaboration would go both with the cache and without the cache.
 
@@ -19,7 +20,7 @@ Throughout the tutorial, User A uses a lighter interface while User B has Stata 
 
 ## 1.1  User A makes edits to dataprep.do
 
-User A edits ‘dataprep.do’, creating a cubed variable, then reruns `statacons` and sees the changes.
+User A edits ‘dataprep.do’, creating a cubed variable
 
 ![part1 1 1](https://user-images.githubusercontent.com/92002881/183445307-5e4ff3b3-b89b-40fe-ab5d-6c0fd8f3d19e.png)
 ![part1 1 2](https://user-images.githubusercontent.com/92002881/183445700-0869fd06-934e-47e5-a03e-b88f8ff31061.png)
@@ -81,8 +82,7 @@ Now, User B runs `statacons` with the updated ‘dataprep.do’ file**. \
 ** **
 
 
-## 1.6 User B makes edits to analysis.do, runs `statacons`, and pushes edits to GitHub
-
+## 1.6 User B makes edits to analysis.do and runs `statacons`
 Now, User B edits ‘analysis.do’. 
 
 User B’s original ‘analysis.do’ is here.
@@ -97,12 +97,15 @@ User B now runs `statacons` again. Notice ‘analysis.do’ runs but ‘dataprep
 
 ![part1 6 3](https://user-images.githubusercontent.com/92002881/183446679-ef1f92d2-39df-4993-891a-c0865c207e63.png)
 
+## 1.7 User B pushes edits to GitHub
+
 User B pushes the edited ‘analysis.do’ on github.
 
 ![part1 6 4](https://user-images.githubusercontent.com/92002881/183446680-c43688d8-0c53-4177-9c62-c17e12919daa.png)
 
 
-## 1.7 User A gets edited ‘analysis.do’ code from GitHub and runs statacons
+
+## 1.8 User A gets edited ‘analysis.do’ code from GitHub and runs statacons
 
 User A pulls the updated ‘analysis.do’ from GitHub and reruns `statacons`. ‘analysis.do’ has changed, so we expect that `statacons` will run it again. When using the `tree(status,prune)` option, notice that ‘scatterplot.pdf’ and ‘regressionTable.tex’ are not current. 
 
