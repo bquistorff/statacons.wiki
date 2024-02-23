@@ -116,7 +116,9 @@ As expected, `statacons` re-built  ‘scatterplot.pdf’ because its source file
 
 ## The issue: rebuilding outputs
 
-This task had a relatively simple dependency tree, and was not costly as far as time. However, on a more involved project, you do not want to be rerunning everything after each minor edit to a do-file. Using the cache will eliminate this issue. We add the cache to this worked example in [Part 2: Shared outputs using the SCons cache](Collaboration-with-Statacons,-Part-2,-Shared-outputs-using-the-SCons-cache).
+Notice that this process involved some rebuilding of outputs. Specifically, in Step 1.5, User B had to run `datatprep.do` to build `auto-modified.dta`, which User A had already built in Step 1.2. Similarly, in Step 1.9, User A had to run `analysis.do` to build its targets, which User B had already done in Step 1.6.
+
+In this example, rebuilding files does not take a long time. However, on a more complex project, you do not each collaborator to have to rebuild all targets. Using the SCons cache will eliminate this issue. We add the cache to this worked example in [Part 2: Shared outputs using the SCons cache](Collaboration-with-Statacons,-Part-2,-Shared-outputs-using-the-SCons-cache).
 
 
 ## Caveats and Best Practices When Sharing Code on GitHub
