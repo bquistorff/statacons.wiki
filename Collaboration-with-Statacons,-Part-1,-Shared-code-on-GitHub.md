@@ -1,18 +1,3 @@
-# Wiki: Collaborative workflows
-
-
-# Goals
-
-**1. Show how to collaborate just with shared code on github**
-
-**2. Show that the issue with this is that each user has to rebuild files every time**
-
-**3. Show how to add a shared scons cache on Dropbox to fix this issue**
-
-In Part 1, we will address Goal 1, using statacons while sharing code on github.
-
-In Part 2, we will address Goals 2 and 3.
-
 # Part 1. Sharing Code on GitHub
 
 _Suppose that Users A and B are collaborating on the Introductory Example of Section 2. User A is working primarily on the dataprep task and User B is working primarily on analysis. We'll distinguish between User A and User B by using different schemes, User A will use gray-blue scheme and User B will use black-yellow scheme._
@@ -25,8 +10,7 @@ We give a demonstration of real time collaboration, following these steps:
 4. User B runs the latest code using statacons
 5. User B makes edits to analysis.do and runs statacons to update the outputs
 6. User B pushes the code to GitHub
-7. User A gets the latest code from GitHub
-8. User A runs statacons to get the updated outputs
+7. User A gets the latest code from GitHub and runs statacons to create the updated outputs
 
 Our demonstration will show how this collaboration would go both with the cache and without the cache.
 
@@ -127,7 +111,9 @@ User A pulls the updated ‘analysis.do’ from GitHub and reruns `statacons`. �
 
 As expected, `statacons` re-built  ‘scatterplot.pdf’ because its source file ‘analysis.do’ changed.
 
-This task had a relatively simple dependency tree, and was not costly as far as time. However, on a more involved project, you do not want to be rerunning everything after each minor edit to a do-file. Using the cache will eliminate this issue. 
+## The issue: rebuilding outputs
+
+This task had a relatively simple dependency tree, and was not costly as far as time. However, on a more involved project, you do not want to be rerunning everything after each minor edit to a do-file. Using the cache will eliminate this issue. We add the cache to this worked example in [Part 2: Shared outputs using the SCons cache](Collaboration-with-Statacons,-Part-2,-Shared-outputs-using-the-SCons-cache).
 
 
 ## Caveats and Best Practices When Sharing Code on GitHub
