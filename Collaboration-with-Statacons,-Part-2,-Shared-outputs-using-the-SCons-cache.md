@@ -152,9 +152,9 @@ Users should take care not to update the cache unnecessarily, and only update th
 
    SCons equivalent: `--cache-debug=-`
 
-`cache_debug(_file_)` saves information on the cache files being used to _file_
+`cache_debug(file)` saves information on the cache files being used to _file_
 
-   SCons equivalent: `--cache-debug=_file_`
+   SCons equivalent: `--cache-debug=file`
 
 `cache_disable` tells `statacons` to not write files to the cache, nor use files from the cache
 
@@ -168,6 +168,6 @@ Users should take care not to update the cache unnecessarily, and only update th
 
    SCons equivalent: `--cache-readonly`
 
-`cache_show` by default, SCons will print “ **retrieved _file _from cache** ” to the screen when it pulls a file from the cache rather than building it. With `cache_show` enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
+`cache_show` by default, SCons will print `retrieved file from cache`  to the screen when it pulls a file from the cache rather than building it. With `cache_show` enabled, SCons will instead print what it _would have done_ to build the file if it had not used the cache
 
    SCons equivalent: `--cache-show`
