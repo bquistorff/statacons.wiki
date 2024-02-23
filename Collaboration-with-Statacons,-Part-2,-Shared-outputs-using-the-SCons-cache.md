@@ -1,5 +1,8 @@
 # Part 2: Shared outputs using the SCons cache
 
+Recall from [Part 1: Shared Code on GitHub](Collaboration-with-Statacons,-Part-1,-Shared-code-on-GitHub), the issue was unnecessary rebuilding of outputs. Specifically, in Step 1.5, User B had to run `datatprep.do` to build `auto-modified.dta`, which User A had already built in Step 1.2. Similarly, in Step 1.9, User A had to run `analysis.do` to build its targets, which User B had already done in Step 1.6.
+
+Statacons helped manage this process, and for simple workflows this is not an issue, but repeating these builds could be slow if either takes a long time. We address this using the SCons cache.
 
 ## User A and B designate a shared cache directory
 
