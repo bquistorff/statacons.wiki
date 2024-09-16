@@ -1,0 +1,1 @@
+* [Installation Guide](https://bquistorff.github.io/statacons/installation.html): https://bquistorff.github.io/statacons/installation.html
