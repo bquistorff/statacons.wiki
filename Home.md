@@ -2,6 +2,8 @@ Welcome to the statacons wiki! User contributions are welcome.
 
 Content:
 
+- Getting Started
+
 - Additional functionality:
     * [Snippets](Snippets)
     - [Collaboration using GitHub and the SCons cache](Collaboration-using-GitHub-and-the-SCons-cache) 
