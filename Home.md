@@ -2,7 +2,7 @@ Welcome to the statacons wiki! User contributions are welcome.
 
 Content:
 
-- Getting Started
+- [Getting Started](Getting-Started)
 
 - Additional functionality:
     * [Snippets](Snippets)
