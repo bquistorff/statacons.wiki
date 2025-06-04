@@ -56,3 +56,20 @@ pip install pywin32
 ~~~~
 
 You may have to run the terminal app in Administrator mode.
+
+# deprecation warnings 
+
+If you get a warning message such as
+
+~~~
+C:\ado\plus/py/runscons.py:40: DeprecationWarning: pkg_resources is deprecated as an API. 
+See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging
+~~~
+
+be sure you have [updated](https://bquistorff.github.io/statacons/installation.html#updating-statacons) to the latest version of `statacons`, including the `.py` modules:
+
+~~~
+net install statacons, from(https://raw.github.com/bquistorff/statacons/main/) force replace
+~~~
+
