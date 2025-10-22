@@ -73,3 +73,37 @@ be sure you have [updated](https://bquistorff.github.io/statacons/installation.h
 net install statacons, from(https://raw.github.com/bquistorff/statacons/main/) force replace
 ~~~
 
+# statacons not auto-finding Stata executable 
+
+We have tried to write statacons so that it can find Stata's executable for a variety of installation setups. However, if you have Stata installed in an unusual place or along a path we have not covered, you will get an error like this:
+
+~~~~
+. statacons, show_config
+scons: Reading SConscript files ...
+Can't find Stata from config or defaults
+Current config:
+KeyError: 'STATABATCHCOM':
+  File "C:\Users\rpguiter\work\BGD_San_Struc\SConstruct", line 4:
+    env = pystatacons.init_env()
+  File "C:\Users\rpguiter\AppData\Local\miniconda3\Lib\site-packages\pystatacons\stata_utils.py", li
+> ne 536:
+    print("Stata batch found automatically: " + env['STATABATCHCOM'])
+  File "C:\Users\rpguiter\AppData\Local\miniconda3\Lib\site-packages\SCons\Environment.py", line 603
+> :
+    return self._dict[key]
+Error from Python: 2
+r(7103);
+~~~~
+
+This occured because I had Stata installed in a directory path we had not anticipated.
+
+~~~~
+. di "`c(sysdir_stata)'"
+C:\Program Files\StataNow19/
+~~~~
+
+To fix this problem, I edited `stata_exe` in `config_local.ini` as follows
+~~~~
+stata_exe: "C:/Program Files/StataNow19/StataMP-64.exe"
+~~~~
+
