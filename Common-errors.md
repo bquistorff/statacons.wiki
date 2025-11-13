@@ -107,3 +107,4 @@ To fix this problem, I edited `stata_exe` in `config_local.ini` as follows
 stata_exe: "C:/Program Files/StataNow19/StataMP-64.exe"
 ~~~~
 
+This specific problem of not finding `StataNow` has been addressed in v3.0.4 (released 2025-11-11) but still provides a useful example of what can go wrong when `statacons` is not able to find your Stata `.exe` automatically.
