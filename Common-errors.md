@@ -49,7 +49,7 @@ Solution: instruct Stata to close the relevant files (e.g., `log close _all` or 
 
 # do-files take much longer than expected
 
-Check that you have installed the Python package `pywin32`. To install, open the relevant command prompt (e.g., Powershell, Anaconda Powershell Prompt):
+(Windows only) Check that you have installed the Python package `pywin32`. To install, open the relevant command prompt (e.g., Powershell, Anaconda Powershell Prompt):
 
 ~~~~
 pip install pywin32
