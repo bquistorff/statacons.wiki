@@ -1,5 +1,11 @@
 Contribute common errors with diagnosis and treatment here.
 
+# error with .sig file when working on Dropbox
+
+If you are using statacons within a Dropbox folder,Dropbox may briefly "lock" files that statacons creates. If statacons then needs to rewrite or add to this file, you may get an error.
+
+The easiest fix is to pause dropbox while you are working.
+
 # Error when computing dta-signature
 
 There was a bug in early versions of `complete_datasignature.ado` that caused errors when data labels or notes included double-quotes.
