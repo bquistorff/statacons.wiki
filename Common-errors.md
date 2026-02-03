@@ -128,3 +128,16 @@ stata_exe: "C:/Program Files/StataNow19/StataMP-64.exe"
 ~~~~
 
 This specific problem of not finding `StataNow` has been addressed in v3.0.4 (released 2025-11-11) but still provides a useful example of what can go wrong when `statacons` is not able to find your Stata `.exe` automatically.
+
+# UnicodeDecodeError 
+
+If your dataset contains non-unicode characters (either in the values or labels), you may get a UnicodeDecodeError from scons. Note: this may occur even though `complete_datasignature` returns a valid sig.
+
+Workaround (unsatisfactory): get rid of non-unicode characters.
+
+~~~
+  File "C:\Users\rpguiter\AppData\Local\miniconda3\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 1314: character maps to <undefined>
+~~~
