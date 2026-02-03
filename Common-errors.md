@@ -11,11 +11,13 @@ Longer-term solution - use python or SCons equivalents of `shell pssuspend Dropb
 Examples:
 
 ~~~
-Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\project-village-IDs.dta: [WinError 32] The process cannot access the file because it is being used by another process: 'sig-21321d80.txt'
+Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\project-village-IDs.dta: 
+ [WinError 32] The process cannot access the file because it is being used by another process: 'sig-21321d80.txt'
 ~~~
 
 ~~~
-Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\project-village-IDs.dta: [WinError 32] The process cannot access the file because it is being used by another process: 'stata-21eaf7f4.log'
+Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\project-village-IDs.dta: 
+ [WinError 32] The process cannot access the file because it is being used by another process: 'stata-21eaf7f4.log'
 ~~~
 
 # Error when computing dta-signature
