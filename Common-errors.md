@@ -1,10 +1,22 @@
 Contribute common errors with diagnosis and treatment here.
 
-# error with .sig file when working on Dropbox
+# error with file access when working on Dropbox
 
-If you are using statacons within a Dropbox folder,Dropbox may briefly "lock" files that statacons creates. If statacons then needs to rewrite or add to this file, you may get an error.
+If you are using statacons within a Dropbox folder, Dropbox may briefly "lock" temporary or helper files that statacons creates (e.g., .txt, .sig, .do, .log). If statacons then needs to rewrite or add to this file, you may get an error.
 
-The easiest fix is to pause dropbox while you are working.
+The easiest workaround is to pause dropbox while you are working.
+
+Longer-term solution - use python or SCons equivalents of `shell pssuspend Dropbox` and `shell pssuspend -r Dropbox` to pause dropbox during a build
+
+Examples:
+
+~~~
+Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\project-village-IDs.dta: [WinError 32] The process cannot access the file because it is being used by another process: 'sig-21321d80.txt'
+~~~
+
+~~~
+Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\project-village-IDs.dta: [WinError 32] The process cannot access the file because it is being used by another process: 'stata-21eaf7f4.log'
+~~~
 
 # Error when computing dta-signature
 
