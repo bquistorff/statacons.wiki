@@ -4,7 +4,7 @@ Contribute common errors with diagnosis and treatment here.
 
 If you are using statacons within a Dropbox folder, Dropbox may briefly "lock" temporary or helper files that statacons creates (e.g., .txt, .sig, .do, .log). If statacons then needs to rewrite or add to this file, you may get an error.
 
-The easiest workaround is to pause dropbox while you are working.
+The easiest workaround is to pause dropbox syncing while you are working.
 
 Longer-term solution - use python or SCons equivalents of `shell pssuspend Dropbox` and `shell pssuspend -r Dropbox` to pause dropbox during a build
 
