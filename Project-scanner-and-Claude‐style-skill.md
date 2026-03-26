@@ -1,4 +1,4 @@
-We have experimented with a python-based scanner `scan_project.py` to identify dependencies and targets in do-files, and a python script `gen_sconstruct.py` to create a **draft** `SConstruct` based on the findings of `scan_project.py`. We also provide a Claude-style `SKILL.md` that suggests and then runs a workflow using these scripts.
+We have experimented with a python-based scanner `scan_project.py` to identify source files (primarily do-files), dependencies and targets, and a python script `gen_sconstruct.py` to create a **draft** `SConstruct` based on the findings of `scan_project.py`. We also provide a Claude-style `SKILL.md` that suggests and then runs a workflow using these scripts.
 
 None of these are officially supported and are very much user-beware. In limited experimentation, these have been successful at creating good first drafts, but require some user intervention, checking and editing.
 
