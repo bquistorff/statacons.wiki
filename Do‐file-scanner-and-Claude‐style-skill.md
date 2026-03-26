@@ -1,0 +1,14 @@
+We have experimented with a python-based scanner `scan_project.py` to identify dependencies and targets in do-files, and a python script `gen_sconstruct.py` to create a **draft** `SConstruct` based on the findings of `scan_project.py`. We also provide a Claude-style `SKILL.md` that suggests and then runs a workflow using these scripts.
+
+None of these are officially supported and are very much user-beware. In limited experimentation, these have been successful at creating good first drafts, but require some user intervention, checking and editing.
+
+We welcome feedback and improvements.
+
+These materials are in the [examples](https://github.com/bquistorff/statacons/tree/main/examples) section of the repo, under [skills/create-sconstruct](https://github.com/bquistorff/statacons/tree/main/examples/skills/create-sconstruct):
+
+- SKILL.md: detailed workflow (auto-generate via scanner or manual), scanner/generator usage, configuration and troubleshooting guidance.
+- assets/SConstruct-template.py: minimal SConstruct template for mixed Stata/Python pipelines.
+- references/: in-depth docs for SCons (general and Python) and Statacons (general and habits/style).
+- scripts/: README plus scan_project.py and gen_sconstruct.py to scan projects and generate SConstruct drafts/fragments (supports draft/overwrite/fragment modes and ado tracking flags).
+
+These files provide an automated scanner->generator path (scan_results.yaml -> SConstruct.draft) and best-practice guidance for encoding do-file build order, dependency tracking, and mixing Python and Stata tasks.
