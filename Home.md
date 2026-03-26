@@ -12,6 +12,7 @@ Content:
     - [Statacons and literate programming](Statacons-and-literate-programming)
     - [Cache with cache disabled by default](Cache-with-cache-disabled-as-default)
     - [Compiling a PDF from LaTeX](Compiling-a-PDF-from-LaTeX)
+    - [Scanner and Claude skill (preliminary)](Project-scanner-and-Claude‐style-skill)
 
 - [Troubleshooting](Troubleshooting):
     - [Diagnosing errors](Diagnosing-errors)
