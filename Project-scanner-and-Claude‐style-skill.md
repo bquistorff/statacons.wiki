@@ -6,9 +6,9 @@ We welcome feedback and improvements.
 
 These materials are in the [examples](https://github.com/bquistorff/statacons/tree/main/examples) section of the repo, under [skills/create-sconstruct](https://github.com/bquistorff/statacons/tree/main/examples/skills/create-sconstruct):
 
-- SKILL.md: detailed workflow (auto-generate via scanner or manual), scanner/generator usage, configuration and troubleshooting guidance.
+- SKILL.md: detailed workflow (auto-generate via scanner or manual), scanner/generator usage, configuration and troubleshooting guidance. The skill is named `create-sconstruct`.
 - assets/SConstruct-template.py: minimal SConstruct template for mixed Stata/Python pipelines.
-- references/: in-depth docs for SCons (general and Python) and Statacons (general and habits/style).
+- references/: in-depth docs for SCons (general and Python) and Statacons (general and habits/style). These are primarily intended as references for an LLM implementing the `create-sconstruct` skill, but may be useful to human readers as well.
 - scripts/: README plus scan_project.py and gen_sconstruct.py to scan projects and generate SConstruct drafts/fragments (supports draft/overwrite/fragment modes and ado tracking flags).
 
 These files provide an automated scanner->generator path (scan_results.yaml -> SConstruct.draft) and best-practice guidance for encoding do-file build order, dependency tracking, and mixing Python and Stata tasks.
