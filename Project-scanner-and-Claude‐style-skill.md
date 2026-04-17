@@ -12,3 +12,15 @@ These materials are in the [examples](https://github.com/bquistorff/statacons/tr
 - scripts/: README plus scan_project.py and gen_sconstruct.py to scan projects and generate SConstruct drafts/fragments (supports draft/overwrite/fragment modes and ado tracking flags).
 
 These files provide an automated scanner->generator path (scan_results.yaml -> SConstruct.draft) and best-practice guidance for encoding do-file build order, dependency tracking, and mixing Python and Stata tasks.
+
+Using the scripts requires Python 3.10 or more recent and the `pyyaml` Python package. To install `pyyaml`, enter the following at the appropriate command prompt:
+
+~~~
+pip install pyyaml
+~~~
+
+To confirm that the installation was successful (or to see if `pyyaml` is already available to you), enter the following at the appropriate command prompt:
+
+~~~
+pip show pyyaml
+~~~
