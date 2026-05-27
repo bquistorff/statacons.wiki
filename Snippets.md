@@ -1,6 +1,6 @@
 # Python dictionary
 
-How to create several similar objects using a Python for loop and a [dictionary](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) or `dict` object (for "dictionary"). Here, the `dict` object is `main_specs_estim`:
+How to create several similar objects using a Python for loop and a [dictionary](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) or `dict` object. Here, the `dict` object is `main_specs_estim`:
 
 ```
 
@@ -33,7 +33,7 @@ HCH_tabfig = env.StataBuild(
 
 ```
 
-If we wanted to refer to just one of the entries, we would use the `key`, e.g., `HCH_specs_estim[noCovars]`
+If we wanted to refer to just one of the entries, we would use the `key`, e.g., `HCH_specs_estim[noCovars]`.
 
 # R Builder
 A simple builder (doesn't clean-up the log file, and if run in parallel it should output to different log files)
