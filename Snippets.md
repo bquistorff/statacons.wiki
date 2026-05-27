@@ -1,3 +1,40 @@
+# Python dictionary
+
+How to create several similar objects using a Python for loop and a [dictionary](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) or `dict` object (for "dictionary"). Here, the `dict` object is `main_specs_estim`:
+
+```
+
+# define set of values to loop over
+HCH_specs = ["noCovars","interact", "density"]
+
+# create empty dict object
+HCH_specs_estim = {}
+
+# fill out the entries in HCH_specs_estim 
+for SPEC in HCH_specs:
+    HCH_specs_estim[SPEC] = env.StataBuild(
+        target = [
+            f'output/sters/gmm-HCH-{SPEC}.sters',
+            f'output/data/estimation/gmm-HCH-{SPEC}-hh.dta'
+        ],
+        source = f'code/gmm-2step-HCH-{SPEC}.do',
+        depends = [dataprep, GMM_ado]
+    )
+    
+# create a variable with all entries 
+HCH_specs_estim_all = list(HCH_specs_estim.values())
+
+# use as dependency for next target 
+HCH_tabfig = env.StataBuild(
+      target = ['output/tab/tex/gmm-HCH.tex','output/tab/tex/gmm-HCH-notes.tex'],
+      source = 'code/gmm-2step-HCH-tabfig.do',
+      depends = [HCH_specs_estim_all]
+)
+
+```
+
+If we wanted to refer to just one of the entries, we would use the `key`, e.g., `HCH_specs_estim[noCovars]`
+
 # R Builder
 A simple builder (doesn't clean-up the log file, and if run in parallel it should output to different log files)
 ```Python
