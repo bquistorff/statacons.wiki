@@ -17,6 +17,7 @@ Content:
 - [Troubleshooting](Troubleshooting):
     - [Diagnosing errors](Diagnosing-errors)
     - [Common errors](Common-errors)
+    - [Using statacons with Dropbox or similar](Using-statacons-with-Dropbox-or-similar)
 
 - [Applied Examples](Applied-Examples)
 
