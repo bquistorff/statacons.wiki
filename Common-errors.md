@@ -6,7 +6,9 @@ If you are using statacons within a Dropbox folder, Dropbox may briefly "lock" t
 
 The easiest workaround is to pause dropbox syncing while you are working.
 
-Longer-term solution - use python or SCons equivalents of `shell pssuspend Dropbox` and `shell pssuspend -r Dropbox` to pause dropbox during a build
+You can also experiment with a global `rules.dropboxignore` file, see https://github.com/bquistorff/statacons/wiki/Using-statacons-with-Dropbox-or-similar
+
+Longer-term solution - use python or SCons equivalents of `shell pssuspend Dropbox` and `shell pssuspend -r Dropbox` to pause dropbox during a build (excessive?)
 
 Examples:
 
