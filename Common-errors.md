@@ -133,13 +133,22 @@ This specific problem of not finding `StataNow` has been addressed in v3.0.4 (re
 
 # UnicodeDecodeError 
 
-If your dataset contains non-unicode characters (either in the values or labels), you may get a UnicodeDecodeError from scons. Note: this may occur even though `complete_datasignature` returns a valid sig.
-
-Workaround (unsatisfactory): get rid of non-unicode characters.
-
 ~~~
   File "C:\Users\rpguiter\AppData\Local\miniconda3\Lib\encodings\cp1252.py", line 23, in decode
     return codecs.charmap_decode(input,self.errors,decoding_table)[0]
            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 1314: character maps to <undefined>
 ~~~
+
+This can be a sign of a version mismatch between `statacons` (Stata package) and `pystatacons` (python package). Check that the versions are consistent. In Stata:
+
+`which statacons` 
+
+Then, at the appropriate terminal prompt:
+
+`pip show pystatacons`
+
+Alternatively, if your dataset contains non-unicode characters (either in the values or labels), you may get a UnicodeDecodeError from scons / python. Note: this may occur even though `complete_datasignature` returns a valid sig.
+
+Workaround (unsatisfactory): get rid of non-unicode characters.
+
