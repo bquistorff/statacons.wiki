@@ -1,6 +1,6 @@
 Contribute common errors with diagnosis and treatment here.
 
-# error with file access when working on Dropbox
+## error with file access when working on Dropbox
 
 If you are using statacons within a Dropbox folder, Dropbox may briefly "lock" temporary or helper files that statacons creates (e.g., .txt, .sig, .do, .log). If statacons then needs to rewrite or add to this file, you may get an error.
 
@@ -22,7 +22,7 @@ Error when computing dta-signature: C:\Users\rpguiter\Dropbox\f2e\out\data\proje
  [WinError 32] The process cannot access the file because it is being used by another process: 'stata-21eaf7f4.log'
 ~~~
 
-# Error when computing dta-signature
+## Error when computing dta-signature
 
 There was a bug in early versions of `complete_datasignature.ado` that caused errors when data labels or notes included double-quotes.
 
@@ -34,7 +34,7 @@ net install statacons, from(https://raw.github.com/bquistorff/statacons/main/) f
 
 If you have `statacons` and `complete_datasignature` installed in multiple locations, you may need to update both the "local" and "default" locations. The explanation is a bit complex, but essentially the problem is that when Python opens Stata for the purpose of creating file signatures, it may not see a local `profile.do` directing it to the local version of `complete_datasignature`.
 
-# File conflicts (Error 608)
+## File conflicts (Error 608)
 
 scons or statacons may fail if you do not have write access to a file. One way for this to happen is if you have been working directly in Stata and Stata still has a file open.
 
@@ -69,7 +69,48 @@ Solution: instruct Stata to close the relevant files (e.g., `log close _all` or 
  closed on:  27 May 2022, 12:18:50
 ~~~~
 
-# do-files take much longer than expected
+## Everything rebuilds after switching Python environments
+
+You built your project successfully, but the next time you run `statacons` --
+without changing any code or data -- it insists on rebuilding targets, giving
+the reason `the contents of the build action changed`. This often happens after
+you switch conda environments (for example from your project environment to
+`base`), or after a Python upgrade. It can happen even when both environments
+have the *exact same* versions of statacons and pystatacons installed.
+
+The cause is that statacons runs Stata through a small Python helper rather than
+a fixed command line. To decide whether a target is still up to date, SCons
+takes a "fingerprint" of that helper's compiled code. Different versions of
+Python compile the same code into slightly different internal instructions, so
+the fingerprint comes out different -- even though statacons itself, your
+do-files, and your data are all identical. SCons sees a changed fingerprint and
+rebuilds just to be safe.
+
+The fix is simply to **always run your build from the same environment.** Pick
+one environment for the project and do all of your `statacons` runs there. (See
+[Working with Python environments](Working-with-Python-environments) for how to
+set one up.) You can check the Python version in an environment with:
+
+```
+python --version
+```
+
+Two environments with different Python versions will trigger this.
+
+If you have already switched and just want to accept the existing output without
+re-running everything, you can run once with `--assume-built`. This tells
+statacons that the current targets are up to date and re-records their
+fingerprints:
+
+```
+statacons --assume-built='*'
+```
+
+Use this only when you know the output files are actually current (as in the
+environment-switch case) -- it tells the build to trust the files already on
+disk.
+
+## do-files take much longer than expected
 
 (Windows only) Check that you have installed the Python package `pywin32`. To install, open the relevant command prompt (e.g., Powershell, Anaconda Powershell Prompt):
 
@@ -79,7 +120,7 @@ pip install pywin32
 
 You may have to run the terminal app in Administrator mode.
 
-# deprecation warnings 
+## deprecation warnings 
 
 If you get a warning message such as
 
@@ -95,7 +136,7 @@ be sure you have [updated](https://bquistorff.github.io/statacons/installation.h
 net install statacons, from(https://raw.github.com/bquistorff/statacons/main/) force replace
 ~~~
 
-# statacons not auto-finding Stata executable 
+## statacons not auto-finding Stata executable 
 
 We have tried to write statacons so that it can find Stata's executable for a variety of installation setups. However, if you have Stata installed in an unusual place or along a path we have not covered, you will get an error like this:
 
@@ -131,7 +172,7 @@ stata_exe: "C:/Program Files/StataNow19/StataMP-64.exe"
 
 This specific problem of not finding `StataNow` has been addressed in v3.0.4 (released 2025-11-11) but still provides a useful example of what can go wrong when `statacons` is not able to find your Stata `.exe` automatically.
 
-# UnicodeDecodeError 
+## UnicodeDecodeError 
 
 ~~~
   File "C:\Users\rpguiter\AppData\Local\miniconda3\Lib\encodings\cp1252.py", line 23, in decode
