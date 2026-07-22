@@ -87,6 +87,8 @@ directly (for example with the `python:` command) for other tasks. Pointing
 Stata at the environment means those calls use the same Python and the same
 packages too.
 
+### Single user
+
 The easiest way is to add two lines to your project's `profile.do` (the file
 Stata runs automatically when it starts up in your project folder). Add these,
 adjusting the paths to match where your environment lives on your computer:
@@ -104,6 +106,43 @@ conda info --envs
 
 The path shown next to your environment name is the folder to use (add
 `\python.exe` and `\Lib\site-packages` as above).
+
+### Shared project / version control
+
+Many teams keep `profile.do` under version control so that everyone working on
+the repo shares the same Stata settings. In that case you should **not** put a
+path like the one above directly in `profile.do` -- each user's environment
+lives in a different place (different user name, different install folder), so a
+hard-coded path would only work for one person.
+
+The simplest fix is to keep the shared `profile.do` free of personal paths, and
+have it pull in a small **local** file that each user creates for themselves.
+
+First, add this one line to the shared, version-controlled `profile.do`:
+
+```stata
+capture noisily include profile_local.do
+```
+
+Then each user creates their own `profile_local.do` in the project folder,
+containing just their two lines:
+
+```
+python set exec C:\Users\jsmith\miniconda3\envs\myproject\python.exe
+python set userpath C:\Users\jsmith\miniconda3\envs\myproject\Lib\site-packages
+```
+
+Finally, add `profile_local.do` to your `.gitignore` so it is never tracked:
+
+```
+profile_local.do
+```
+
+This is the same idea as keeping project-wide settings in a shared file while
+each person keeps their own personal settings in a separate, untracked file
+(just like statacons' own `config_project.ini` vs `config_local.ini`). The
+`capture` at the start means nothing breaks if a user hasn't created their
+`profile_local.do` yet.
 
 ## A heads-up: switching environments can trigger rebuilds
 
