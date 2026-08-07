@@ -5,7 +5,7 @@ Content:
 - [Getting Started](Getting-Started)
 
 - Additional functionality:
-    - [Framesets: a minimal working example](Framesets:-a-minimal-working-example)
+    - [Framesets: a minimal working example](https://github.com/bquistorff/statacons/wiki/Framesets:-a-minimal-working-example)
     * [Snippets](Snippets)
     - [Collaboration using GitHub and the SCons cache](Collaboration-using-GitHub-and-the-SCons-cache) 
          * [Part 1: Shared Code on GitHub](Collaboration-with-Statacons,-Part-1,-Shared-code-on-GitHub)
