@@ -30,13 +30,14 @@ as a single build target or dependency, just like a `.dta` file.
 - Stata 18 or newer (frames themselves need 18+; `statacons` also needs 18+
   to compute a frameset-aware signature -- see the note on `frameset_signing`
   below).
-- `pystatacons` >= 3.1.0:
+- `statacons` >= 3.1.0. In Stata, enter:  
+  ```
+  net install statacons, from(https://raw.github.com/bquistorff/statacons/main/) force replace
+  ```
+- `pystatacons` >= 3.1.0. At the appropriate terminal prompt, enter:
   ```
   pip install --upgrade pystatacons
   ```
-- The `complete_datasignature` ado-file available on your `adopath` (installed
-  the same way as the rest of the `statacons` ado files -- see
-  [Getting Started](Getting-Started) / [Manual installation](Manual-installation)).
 
 If you are on Stata < 18, `statacons` falls back to a plain MD5 checksum of
 the `.dtas` file (no frame-by-frame awareness) and prints a one-time-per-run
