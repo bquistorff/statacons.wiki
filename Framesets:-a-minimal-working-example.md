@@ -1,8 +1,8 @@
 
 
 This page walks through a simple example of using a **frameset**
-(a `.dtas` file) as a build target in `statacons`. It assumes you are already
-comfortable with plain `.dta` targets (see [Getting Started](Getting-Started))
+(a `.dtas` file) in a `statacons` workflow. It assumes you are already
+comfortable with the basics of `statacons` (see [Getting Started](Getting-Started))
 and just want to see framesets in action.
 
 The example below is a annotated version of the "legacy" fixture in
