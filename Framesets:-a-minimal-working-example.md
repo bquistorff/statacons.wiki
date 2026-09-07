@@ -1,6 +1,6 @@
 
 
-This page walks through the smallest possible example of using a **frameset**
+This page walks through a simple example of using a **frameset**
 (a `.dtas` file) as a build target in `statacons`. It assumes you are already
 comfortable with plain `.dta` targets (see [Getting Started](Getting-Started))
 and just want to see framesets in action.
